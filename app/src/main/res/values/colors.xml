@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_bg">#090B0E</color>
+    <color name="bg_screen">#0A0C10</color>
+    <color name="bg_card">#141821</color>
+    <color name="bg_card_stroke">#22FFFFFF</color>
+    <color name="accent_green">#00E676</color>
+    <color name="accent_green_soft">#2200E676</color>
+    <color name="accent_amber">#FFB300</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#A6FFFFFF</color>
+    <color name="text_muted">#6EFFFFFF</color>
+</resources>
