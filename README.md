@@ -15,7 +15,7 @@ Application Android légère qui affiche une **pilule flottante permanente** (st
 
 ## Téléchargement & Installation (Android 8.0+)
 
-1. Rendez-vous dans la section **[Releases](../../releases/latest)** et téléchargez `HyperCharge-v1.0.0.apk`.
+1. Téléchargez directement l'APK signé : **[HyperCharge-v1.0.0.apk](https://github.com/mohamedaminesouguir-star/hypercharge-island/raw/main/releases/HyperCharge-v1.0.0.apk)** (ou depuis la page [Releases](https://github.com/mohamedaminesouguir-star/hypercharge-island/releases/tag/v1.0.0)).
 2. Installez l'APK sur votre téléphone Android (autorisez l'installation depuis des sources inconnues si demandé).
 3. Ouvrez **HyperCharge** et accordez :
    - **Superposition d'écran** *(obligatoire)*
